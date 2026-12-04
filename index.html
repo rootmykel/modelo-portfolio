@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Marina Duarte — Product Designer & Desenvolvedora Front-end</title>
+  <meta name="description" content="Portfólio de Marina Duarte, product designer e desenvolvedora front-end. Interfaces precisas, design systems e identidade visual para marcas que levam design a sério." />
+  <meta name="author" content="Marina Duarte" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://marinaduarte.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Marina Duarte" />
+  <meta property="og:title" content="Marina Duarte — Product Designer & Desenvolvedora Front-end" />
+  <meta property="og:description" content="Interfaces precisas, design systems e identidade visual para marcas que levam design a sério." />
+  <meta property="og:url" content="https://marinaduarte.com/" />
+  <meta property="og:image" content="https://marinaduarte.com/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Prévia do portfólio de Marina Duarte" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Marina Duarte — Product Designer & Front-end" />
+  <meta name="twitter:description" content="Interfaces precisas, design systems e identidade visual." />
+  <meta name="twitter:image" content="https://marinaduarte.com/assets/og-image.png" />
+
+  <meta name="theme-color" content="#f7f7f5" />
+  <meta name="color-scheme" content="light dark" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0a0a'/%3E%3Ccircle cx='50' cy='50' r='17' fill='%23f7f7f5'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.setAttribute('data-theme', t);
+      } catch (e) {
+        d.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marina Duarte",
+    "jobTitle": "Product Designer & Front-end Developer",
+    "url": "https://marinaduarte.com/",
+    "email": "oi@marinaduarte.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressCountry": "BR" },
+    "sameAs": [
+      "https://linkedin.com/in/marinaduarte",
+      "https://github.com/marinaduarte",
+      "https://dribbble.com/marinaduarte"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="wordmark" aria-label="Marina Duarte — início">
+        <span></span>Marina Duarte
+      </a>
+
+      <nav class="nav__links" aria-label="Navegação principal">
+        <a class="nav__link" href="#trabalhos">Trabalhos</a>
+        <a class="nav__link" href="#sobre">Sobre</a>
+        <a class="nav__link" href="#experiencia">Experiência</a>
+        <a class="nav__link" href="#contato">Contato</a>
+      </nav>
+
+      <div class="nav__right">
+        <button class="theme-toggle" data-theme-toggle type="button"
+                aria-label="Alternar tema" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" data-menu-toggle type="button"
+                aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" data-open="false" aria-hidden="true">
+    <nav class="menu__nav" aria-label="Navegação mobile">
+      <a href="#trabalhos">Trabalhos <span>01</span></a>
+      <a href="#sobre">Sobre <span>02</span></a>
+      <a href="#experiencia">Experiência <span>03</span></a>
+      <a href="#contato">Contato <span>04</span></a>
+    </nav>
+    <div class="menu__foot">
+      <span>São Paulo, BR</span>
+      <a href="mailto:oi@marinaduarte.com">oi@marinaduarte.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <header class="hero container" id="top">
+      <div class="hero__top">
+        <span class="pill"><span class="dot"></span>Disponível para novos projetos</span>
+        <span class="hero__clock">São Paulo, BR — <span data-clock>00:00</span></span>
+      </div>
+
+      <h1 class="hero__title">Marina<br /><em>Duarte</em></h1>
+
+      <div class="hero__bottom">
+        <p class="hero__lede">
+          Designer de produto e desenvolvedora front-end.
+          Construo <strong>interfaces precisas</strong> para marcas que
+          levam design a sério — do primeiro rascunho ao pixel final.
+        </p>
+
+        <a href="#trabalhos" class="scroll-cue">
+          Ver trabalhos
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M19 12l-7 7-7-7"/>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <section id="trabalhos" class="works container" aria-labelledby="trabalhos-title">
+      <div class="section-head reveal">
+        <h2 class="label" id="trabalhos-title">01 — Trabalhos selecionados</h2>
+        <span class="label">2022 → 2026</span>
+      </div>
+
+      <a class="work reveal" href="#" aria-label="Nébula — Sistema de identidade, 2025">
+        <span class="work__index">01</span>
+        <span class="work__title">Nébula — Sistema de identidade</span>
+        <span class="work__meta">Branding</span>
+        <span class="work__year">2025</span>
+        <span class="work__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="work reveal" href="#" aria-label="Órbita — App de finanças, 2025">
+        <span class="work__index">02</span>
+        <span class="work__title">Órbita — App de finanças</span>
+        <span class="work__meta">Produto</span>
+        <span class="work__year">2025</span>
+        <span class="work__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="work reveal" href="#" aria-label="Vértice — Site institucional, 2024">
+        <span class="work__index">03</span>
+        <span class="work__title">Vértice — Site institucional</span>
+        <span class="work__meta">Web</span>
+        <span class="work__year">2024</span>
+        <span class="work__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="work reveal" href="#" aria-label="Kraft — Design system, 2024">
+        <span class="work__index">04</span>
+        <span class="work__title">Kraft — Design system</span>
+        <span class="work__meta">Sistema</span>
+        <span class="work__year">2024</span>
+        <span class="work__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="work reveal" href="#" aria-label="Monolito — Editorial digital, 2023">
+        <span class="work__index">05</span>
+        <span class="work__title">Monolito — Editorial digital</span>
+        <span class="work__meta">Direção de arte</span>
+        <span class="work__year">2023</span>
+        <span class="work__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="work reveal" href="#" aria-label="Fresta — Portfólio de arquitetura, 2022">
+        <span class="work__index">06</span>
+        <span class="work__title">Fresta — Portfólio de arquitetura</span>
+        <span class="work__meta">Web</span>
+        <span class="work__year">2022</span>
+        <span class="work__arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <section id="sobre" class="container" aria-labelledby="sobre-title">
+      <div class="section-head reveal">
+        <h2 class="label" id="sobre-title">02 — Sobre</h2>
+        <span class="label">Perfil</span>
+      </div>
+
+      <div class="about__grid">
+        <p class="about__lead reveal">
+          Design que resolve.<br />
+          <span>Interfaces que respiram.</span>
+        </p>
+
+        <div class="about__body">
+          <p class="reveal">
+            Trabalho na interseção entre design e código há mais de oito anos.
+            Comecei desenhando telas e acabei aprendendo a construí-las — o que
+            mudou completamente a forma como penso produto.
+          </p>
+          <p class="reveal">
+            Prefiro sistemas a telas isoladas: tipografia antes de decoração,
+            hierarquia antes de efeito. Acredito que restrição é o que separa
+            um bom layout de um layout memorável.
+          </p>
+
+          <ul class="services reveal">
+            <li><span>01</span>Design de produto &amp; UI/UX</li>
+            <li><span>02</span>Desenvolvimento front-end</li>
+            <li><span>03</span>Identidade visual &amp; direção de arte</li>
+            <li><span>04</span>Design systems &amp; documentação</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="container" aria-labelledby="exp-title">
+      <div class="section-head reveal">
+        <h2 class="label" id="exp-title">03 — Experiência</h2>
+        <span class="label">Trajetória</span>
+      </div>
+
+      <div class="exp-row reveal">
+        <span class="exp-year">2023 — Atual</span>
+        <span class="exp-role">Lead Product Designer</span>
+        <span class="exp-company">Estúdio Nulo</span>
+      </div>
+
+      <div class="exp-row reveal">
+        <span class="exp-year">2021 — 2023</span>
+        <span class="exp-role">Designer de Produto Sênior</span>
+        <span class="exp-company">Agência Vértice</span>
+      </div>
+
+      <div class="exp-row reveal">
+        <span class="exp-year">2019 — 2021</span>
+        <span class="exp-role">UI Designer &amp; Front-end</span>
+        <span class="exp-company">Freelance</span>
+      </div>
+
+      <div class="exp-row reveal">
+        <span class="exp-year">2017 — 2019</span>
+        <span class="exp-role">Designer Visual</span>
+        <span class="exp-company">Casa Mono</span>
+      </div>
+    </section>
+
+    <section id="contato" class="contact container" aria-labelledby="contato-title">
+      <h2 class="contact__eyebrow label reveal" id="contato-title">04 — Vamos trabalhar juntos</h2>
+
+      <a class="email reveal" href="mailto:oi@marinaduarte.com">oi@marinaduarte.com</a>
+
+      <ul class="contact__socials reveal">
+        <li><a class="social" href="https://linkedin.com/in/marinaduarte" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+        <li><a class="social" href="https://github.com/marinaduarte" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a class="social" href="https://dribbble.com/marinaduarte" target="_blank" rel="noopener noreferrer">Dribbble ↗</a></li>
+        <li><a class="social" href="https://instagram.com/marinaduarte" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <span>© <span data-year>2026</span> Marina Duarte</span>
+      <span></span>
+      <a href="#top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
